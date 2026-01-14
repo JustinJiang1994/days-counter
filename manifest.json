@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "重要日子记录",
+  "version": "1.0.0",
+  "description": "计算并显示当前日期与指定日期之间的已过天数，支持多条日期记录管理",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

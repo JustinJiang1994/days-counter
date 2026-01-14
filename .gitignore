@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files
+*.docx
+*.log
+
+# Test files
+test.html
+test_date_calculation.js
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node modules (if any)
+node_modules/
+
+# Build files
+*.zip
+
+# Package files
+PACKAGE_GUIDE.md
+GITHUB_DESCRIPTION.md
